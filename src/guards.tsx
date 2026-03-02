@@ -34,14 +34,14 @@ export const DashboardGuard = () => {
 
   if (!dashboardContract) return <Navigate to="/forbidden" replace />;
 
-  const isAnswerPage = pathname.includes('/answer');
+  const isViewPage = pathname.includes('/view');
   
-  if (!isAnswerPage) {
+  if (!isViewPage) {
     if (dashboardRole !== 'admin') return <Navigate to="/forbidden" replace />;
-    if (isMobile) return <Navigate to="/forbidden" replace />; // PC ONLY
+    if (isMobile) return <Navigate to="/forbidden" replace />; // 管理画面はPC専用
   }
   
-  // スマホはSP版へ、PCはPC版へ（管理者画面でPCから `/sp/survey` にアクセスされた場合も `/survey` に戻す）
+  // スマホはSP版へ、PCはPC版へ（管理者画面でPCから `/sp/dashboard` にアクセスされた場合も `/dashboard` に戻す）
   if (isMobile && !pathname.startsWith('/sp/')) {
     return <Navigate to={`/sp${pathname}`} replace />;
   }

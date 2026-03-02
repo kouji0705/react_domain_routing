@@ -17,7 +17,7 @@ export const PageTemplate = ({ title }: { title: string }) => {
           <Link to="/document" className="bg-orange-50 hover:bg-orange-100 text-orange-800 border border-orange-200 px-4 py-2 rounded transition-colors font-medium">📄 ドキュメントPC</Link>
           <Link to="/document/detail" className="bg-orange-50 hover:bg-orange-100 text-orange-800 border border-orange-200 px-4 py-2 rounded transition-colors font-medium">✅ ドキュメント詳細</Link>
           <Link to="/dashboard" className="bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 px-4 py-2 rounded transition-colors font-medium">📊 ダッシュボード管理</Link>
-          <Link to="/dashboard/view/1" className="bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 px-4 py-2 rounded transition-colors font-medium">📝 ダッシュボード表示</Link>
+          <Link to="/dashboard/view/1" className="bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200 px-4 py-2 rounded transition-colors font-medium">📝 ダッシュボード閲覧</Link>
           <Link to="/settings" className="bg-pink-50 hover:bg-pink-100 text-pink-800 border border-pink-200 px-4 py-2 rounded transition-colors font-medium">📦 設定PC</Link>
         </div>
       </div>
@@ -39,5 +39,5 @@ export const Uninitialized = () => (
 export const DocumentHome = () => <PageTemplate title="📄 ドキュメントトップ画面" />;
 export const DocumentDetail = () => <PageTemplate title="✅ ドキュメント詳細画面 (ロール必要)" />;
 export const DashboardHome = () => <PageTemplate title="📊 ダッシュボード管理画面 (管理者のみ)" />;
-export const DashboardView = () => <PageTemplate title="📝 ダッシュボード表示画面 (誰でもOK)" />;
+export const DashboardView = () => <PageTemplate title="📝 ダッシュボード閲覧画面 (誰でもOK)" />;
 export const SettingsHome = () => <PageTemplate title="📦 設定トップ画面" />;
